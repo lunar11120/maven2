@@ -5,17 +5,18 @@
          version="3.1">
     <display-name>maven2</display-name>
 
+   <!-- This is from SpringOauth2Demo google cloud console-->
     <context-param>
         <param-name>GOOGLE_CLIENT_ID</param-name>
-        <param-value></param-value>
+        <param-value>469397192090-gjevgcrhmrtuuiajm7amdu9vo79v3bk1.apps.googleusercontent.com</param-value>
     </context-param>
     <context-param>
         <param-name>GOOGLE_CLIENT_SECRET</param-name>
-        <param-value></param-value>
+        <param-value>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</param-value>
     </context-param>
     <context-param>
         <param-name>GOOGLE_REDIRECT_URI</param-name>
-        <param-value></param-value>
+        <param-value>http://localhost:8080/maven2/callback</param-value>
     </context-param>
 
 
